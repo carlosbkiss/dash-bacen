@@ -5,7 +5,7 @@
       "unit": "% a.a.",
       "trend": 0.0,
       "source": "Banco Central",
-      "updatedAt": "2026-11-28 19:17:45",
+      "updatedAt": "2026-11-29 19:41:58",
       "previousValue": null,
       "previousDate": null
     },
@@ -14,7 +14,7 @@
       "unit": "% 12m",
       "trend": 0.0,
       "source": "Banco Central",
-      "updatedAt": "2026-11-28 19:17:45",
+      "updatedAt": "2026-11-29 19:41:58",
       "previousValue": 4.58,
       "previousDate": "2026-11-11"
     },
@@ -23,7 +23,7 @@
       "unit": "% a.m.",
       "trend": 0.0,
       "source": "Banco Central",
-      "updatedAt": "2026-11-28 19:17:45",
+      "updatedAt": "2026-11-29 19:41:58",
       "previousValue": 0.6721,
       "previousDate": "2026-11-26"
     },
@@ -32,7 +32,7 @@
       "unit": "R$/USD",
       "trend": 0.0,
       "source": "Banco Central",
-      "updatedAt": "2026-11-28 19:17:45",
+      "updatedAt": "2026-11-29 19:41:58",
       "previousValue": 5.7446,
       "previousDate": "2026-11-26"
     },
@@ -41,7 +41,7 @@
       "unit": "% IPCA proj.",
       "trend": 0.0,
       "source": "Banco Central",
-      "updatedAt": "2026-11-28 19:17:45",
+      "updatedAt": "2026-11-29 19:41:58",
       "previousValue": null,
       "previousDate": null
     },
@@ -50,7 +50,7 @@
       "unit": "%",
       "trend": 0.0,
       "source": "IBGE",
-      "updatedAt": "2026-11-28 19:17:45",
+      "updatedAt": "2026-11-29 19:41:58",
       "previousValue": 5.2,
       "previousDate": "2026-11-26"
     },
@@ -59,7 +59,7 @@
       "unit": "% acum. 4tri",
       "trend": 0.0,
       "source": "IBGE",
-      "updatedAt": "2026-11-28 19:17:45",
+      "updatedAt": "2026-11-29 19:41:58",
       "previousValue": null,
       "previousDate": null
     },
@@ -68,7 +68,7 @@
       "unit": "pontos",
       "trend": 0.0,
       "source": "FGV/IBGE",
-      "updatedAt": "2026-11-28 19:17:45",
+      "updatedAt": "2026-11-29 19:41:58",
       "previousValue": null,
       "previousDate": null
     },
@@ -78,11 +78,11 @@
       "interpretation": "Mercado espera QUEDA de juros",
       "unit": "pp",
       "source": "Calculado (Focus IPCA - Selic)",
-      "updatedAt": "2026-11-28 19:17:45"
+      "updatedAt": "2026-11-29 19:41:58"
     }
   },
   "metadata": {
-    "lastUpdate": "2026-11-28 19:17:45",
+    "lastUpdate": "2026-11-29 19:41:58",
     "successRate": "5/8",
     "apiStatus": {
       "selic": true,
@@ -96,21 +96,6 @@
     }
   },
   "history": {
-    "2026-10-29": {
-      "date": "2026-10-29",
-      "timestamp": "2026-10-29 17:50:26",
-      "data": {
-        "selic": 13.75,
-        "ipca": 4.58,
-        "poupanca": 0.67,
-        "dolar": 5.3744,
-        "focus": 4.86,
-        "desemprego": 5.3,
-        "pib": 2.3,
-        "confianca": 101.5,
-        "spread": -8.89
-      }
-    },
     "2026-10-30": {
       "date": "2026-10-30",
       "timestamp": "2026-10-30 17:30:53",
@@ -549,6 +534,21 @@
     "2026-11-28": {
       "date": "2026-11-28",
       "timestamp": "2026-11-28 19:17:45",
+      "data": {
+        "selic": 13.75,
+        "ipca": 4.63,
+        "poupanca": 0.6699,
+        "dolar": 5.543,
+        "focus": 4.86,
+        "desemprego": 5.1,
+        "pib": 2.3,
+        "confianca": 101.5,
+        "spread": -8.89
+      }
+    },
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "timestamp": "2026-11-29 19:41:58",
       "data": {
         "selic": 13.75,
         "ipca": 4.63,
