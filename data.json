@@ -5,7 +5,7 @@
       "unit": "% a.a.",
       "trend": 0.0,
       "source": "Banco Central",
-      "updatedAt": "2026-12-21 20:34:56",
+      "updatedAt": "2026-12-22 18:29:56",
       "previousValue": null,
       "previousDate": null
     },
@@ -14,7 +14,7 @@
       "unit": "% 12m",
       "trend": 0.0,
       "source": "Banco Central",
-      "updatedAt": "2026-12-21 20:34:56",
+      "updatedAt": "2026-12-22 18:29:56",
       "previousValue": 4.63,
       "previousDate": "2026-12-11"
     },
@@ -23,25 +23,25 @@
       "unit": "% a.m.",
       "trend": 0.0,
       "source": "Banco Central",
-      "updatedAt": "2026-12-21 20:34:56",
+      "updatedAt": "2026-12-22 18:29:56",
       "previousValue": 0.6697,
       "previousDate": "2026-12-17"
     },
     "dolar": {
-      "value": 5.6807,
+      "value": 5.6635,
       "unit": "R$/USD",
-      "trend": 0.0,
+      "trend": -0.3,
       "source": "Banco Central",
-      "updatedAt": "2026-12-21 20:34:56",
-      "previousValue": 5.7256,
-      "previousDate": "2026-12-17"
+      "updatedAt": "2026-12-22 18:29:56",
+      "previousValue": 5.6807,
+      "previousDate": "2026-12-21"
     },
     "focus": {
       "value": 4.86,
       "unit": "% IPCA proj.",
       "trend": 0.0,
       "source": "Banco Central",
-      "updatedAt": "2026-12-21 20:34:56",
+      "updatedAt": "2026-12-22 18:29:56",
       "previousValue": null,
       "previousDate": null
     },
@@ -50,7 +50,7 @@
       "unit": "%",
       "trend": 0.0,
       "source": "IBGE",
-      "updatedAt": "2026-12-21 20:34:56",
+      "updatedAt": "2026-12-22 18:29:56",
       "previousValue": 5.2,
       "previousDate": "2026-11-26"
     },
@@ -59,7 +59,7 @@
       "unit": "% acum. 4tri",
       "trend": 0.0,
       "source": "IBGE",
-      "updatedAt": "2026-12-21 20:34:56",
+      "updatedAt": "2026-12-22 18:29:56",
       "previousValue": null,
       "previousDate": null
     },
@@ -68,7 +68,7 @@
       "unit": "pontos",
       "trend": 0.0,
       "source": "FGV/IBGE",
-      "updatedAt": "2026-12-21 20:34:56",
+      "updatedAt": "2026-12-22 18:29:56",
       "previousValue": null,
       "previousDate": null
     },
@@ -78,39 +78,24 @@
       "interpretation": "Mercado espera QUEDA de juros",
       "unit": "pp",
       "source": "Calculado (Focus IPCA - Selic)",
-      "updatedAt": "2026-12-21 20:34:56"
+      "updatedAt": "2026-12-22 18:29:56"
     }
   },
   "metadata": {
-    "lastUpdate": "2026-12-21 20:34:56",
-    "successRate": "0/8",
+    "lastUpdate": "2026-12-22 18:29:56",
+    "successRate": "4/8",
     "apiStatus": {
-      "selic": false,
-      "ipca": false,
+      "selic": true,
+      "ipca": true,
       "poupanca": false,
-      "dolar": false,
+      "dolar": true,
       "focus": false,
-      "desemprego": false,
+      "desemprego": true,
       "pib": false,
       "confianca": false
     }
   },
   "history": {
-    "2026-11-18": {
-      "date": "2026-11-18",
-      "timestamp": "2026-11-18 19:44:12",
-      "data": {
-        "selic": 13.75,
-        "ipca": 4.63,
-        "poupanca": 0.6701,
-        "dolar": 5.8102,
-        "focus": 4.86,
-        "desemprego": 5.2,
-        "pib": 2.3,
-        "confianca": 101.5,
-        "spread": -8.89
-      }
-    },
     "2026-11-19": {
       "date": "2026-11-19",
       "timestamp": "2026-11-19 19:44:53",
@@ -560,9 +545,29 @@
         "confianca": 101.5,
         "spread": -8.89
       }
+    },
+    "2026-12-22": {
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22 18:29:56",
+      "data": {
+        "selic": 13.75,
+        "ipca": 4.82,
+        "poupanca": 0.6424,
+        "dolar": 5.6635,
+        "focus": 4.86,
+        "desemprego": 5.1,
+        "pib": 2.3,
+        "confianca": 101.5,
+        "spread": -8.89
+      }
     }
   },
   "comunicados": [
+    {
+      "titulo": "BC tem nova página de cotação de moedas  ",
+      "data": "2026-12-22T17:37:37Z",
+      "url": "https://www.bcb.gov.br"
+    },
     {
       "titulo": "Banco Central e APPA firmam parceria para implantação do novo Museu de Valores",
       "data": "2026-12-18T19:39:02Z",
@@ -1056,11 +1061,6 @@
     {
       "titulo": " Panorama do Sistema Nacional de Crédito Cooperativo: total de ativos chega a R$885 bi em 2024",
       "data": "2025-07-22T13:31:23Z",
-      "url": "https://www.bcb.gov.br"
-    },
-    {
-      "titulo": " Seminário Sustentabilidade Social discutiu a importância  da responsabilidade social, ambiental e climática no setor financeiro",
-      "data": "2025-07-09T14:32:00Z",
       "url": "https://www.bcb.gov.br"
     }
   ]
